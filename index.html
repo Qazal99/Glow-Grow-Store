@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow &amp; Grow — Botanical Skincare &amp; Haircare</title>
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Google Fonts CDN -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Custom Theme Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Free Kampala delivery on orders above UGX 100,000 | 100% Natural Botanical Formulas
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-gg sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand-font fw-bold" href="index.html">
+        <i class="bi bi-flower1 me-1 text-success"></i> Glow &amp; Grow
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center">
+          <a href="cart.html" class="btn btn-gg-outline cart-icon-wrap me-2">
+            <i class="bi bi-bag"></i>
+            <span class="cart-badge-count" id="cart-badge">0</span>
+          </a>
+          <a href="shop.html" class="btn btn-gg-primary d-none d-md-inline-block">Shop Now</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section mb-5">
+      <div class="container text-center text-lg-start">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <span class="badge bg-warning text-dark mb-3 px-3 py-2 rounded-pill fw-semibold">Pure Botanical Ingredients</span>
+            <h1 class="display-4 fw-bold mb-3">Nourish Your Beauty, Naturally</h1>
+            <p class="lead mb-4 text-light opacity-90">Discover our handcrafted botanical hair oils, whipped body creams, and nutrient-dense serums formulated for natural radiant care.</p>
+            <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
+              <a href="shop.html" class="btn btn-gg-gold btn-lg">Shop Catalog</a>
+              <a href="about.html" class="btn btn-gg-outline text-white border-white btn-lg">Our Story</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Showcase -->
+    <section class="container mb-5">
+      <div class="text-center mb-4">
+        <h2 class="h3">Explore Categories</h2>
+        <p class="text-muted">Targeted natural formulas for your daily regimen</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <a href="shop.html?category=Haircare" class="text-decoration-none">
+            <div class="category-card">
+              <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=600&q=80" alt="Haircare">
+              <div class="p-3">
+                <h3 class="h5 mb-0">Haircare</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="shop.html?category=Skincare" class="text-decoration-none">
+            <div class="category-card">
+              <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80" alt="Skincare">
+              <div class="p-3">
+                <h3 class="h5 mb-0">Skincare</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="shop.html?category=Bodycare" class="text-decoration-none">
+            <div class="category-card">
+              <img src="https://images.unsplash.com/photo-1608248597260-6521e1e515d9?auto=format&fit=crop&w=600&q=80" alt="Bodycare">
+              <div class="p-3">
+                <h3 class="h5 mb-0">Bodycare</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="container mb-5">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <div>
+          <h2 class="h3 mb-1">Featured Best-Sellers</h2>
+          <p class="text-muted mb-0">Handpicked popular customer favorites</p>
+        </div>
+        <a href="shop.html" class="btn btn-gg-outline d-none d-sm-inline-block">View All</a>
+      </div>
+      <div id="featured-products-grid" class="row g-4">
+        <!-- Dynamically populated via js/script.js -->
+      </div>
+    </section>
+
+    <!-- Seasonal Promo Banner -->
+    <section class="container mb-5">
+      <div class="promo-banner text-center text-md-start">
+        <div class="row align-items-center">
+          <div class="col-md-8">
+            <h2 class="h1 mb-2">Ugandan Cold-Pressed Shea Special</h2>
+            <p class="mb-3 fs-5">Get 15% off all whipped body cream bundles throughout this month.</p>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <a href="shop.html" class="btn btn-gg-gold btn-lg">Explore Offers</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Shop With Us -->
+    <section class="container mb-5">
+      <div class="row g-4">
+        <div class="col-6 col-md-3">
+          <div class="value-card">
+            <i class="bi bi-leaf"></i>
+            <h4 class="h6 fw-bold">100% Pure Botanicals</h4>
+            <p class="small text-muted mb-0">No harmful sulfates, parabens, or synthetic toxins.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="value-card">
+            <i class="bi bi-shield-check"></i>
+            <h4 class="h6 fw-bold">Dermatologist Tested</h4>
+            <p class="small text-muted mb-0">Formulated safely for delicate hair and sensitive skin.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="value-card">
+            <i class="bi bi-truck"></i>
+            <h4 class="h6 fw-bold">Fast Delivery</h4>
+            <p class="small text-muted mb-0">Reliable local courier shipping within Kampala.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="value-card">
+            <i class="bi bi-recycle"></i>
+            <h4 class="h6 fw-bold">Eco-Conscious</h4>
+            <p class="small text-muted mb-0">Recyclable glass packaging and low-waste sourcing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="bg-light py-5">
+      <div class="container text-center" style="max-width: 600px;">
+        <h2 class="h3 mb-2">Join Our Glow Community</h2>
+        <p class="text-muted mb-4">Subscribe for beauty tips, formulation breakdowns, and exclusive discounts.</p>
+        <form id="newsletter-form" class="row g-2 justify-content-center">
+          <div class="col-sm-8">
+            <input type="email" id="newsletter-email" class="form-control form-control-lg" placeholder="Enter your email address" required>
+          </div>
+          <div class="col-sm-4">
+            <button type="submit" class="btn btn-gg-primary btn-lg w-100">Subscribe</button>
+          </div>
+        </form>
+        <div id="newsletter-feedback"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-md-4">
+          <h5 class="brand-font fs-4">Glow &amp; Grow</h5>
+          <p class="small text-light opacity-75">Empowering your natural care journey through ethically sourced botanical formulations.</p>
+        </div>
+        <div class="col-md-2">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop Catalog</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5>Customer Care</h5>
+          <ul class="list-unstyled">
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="checkout.html">Checkout Demo</a></li>
+            <li><a href="contact.html">Shipping Policy</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5>Store Location</h5>
+          <p class="small text-light opacity-75 mb-1"><i class="bi bi-geo-alt me-2"></i>Acacia Avenue, Kololo, Kampala, Uganda</p>
+          <p class="small text-light opacity-75 mb-1"><i class="bi bi-telephone me-2"></i>+256 700 000 000</p>
+          <p class="small text-light opacity-75"><i class="bi bi-envelope me-2"></i>hello@glowandgrow.ug</p>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <div class="text-center small text-light opacity-50">
+        &copy; Glow &amp; Grow Store. Educational Practical Web Development Manual.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 Toast Component -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="global-toast" class="toast align-items-center text-white bg-dark border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body" id="global-toast-body">
+          Item updated.
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 my-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

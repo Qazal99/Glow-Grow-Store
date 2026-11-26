@@ -1,0 +1,97 @@
+{ } "CELL_FORMAT_WHOLE_TABLE": { "CELL_GROUP": { "BACKGROUND_COLOR": "#F4F4F6" } } None
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details — Glow & Grow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/ bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/ bootstrap-icons.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2? family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600; 700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body> <!-- Announcement Bar -->
+    <div class="announcement-bar"> Free Kampala delivery on orders above UGX 100,000 | 100% Natural Botanical Formulas
+    </div> <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-gg sticky-top">
+        <div class="container"> <a class="navbar-brand brand-font fw-bold" href="index.html"> <i
+                    class="bi bi-flower1 me-1 text-success"></i> Glow & Grow </a> <button class="navbar-toggler"
+                type="button" data-bstoggle="collapse" data-bs-target="#navbarMain"> <span
+                    class="navbar-toggler-icon"></span> </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center"> <a href="cart.html"
+                        class="btn btn-gg-outline cart-iconwrap me-2"> </a> </div>
+            </div>
+        </div>
+    </nav> <i class="bi bi-bag"></i> <span class="cart-badge-count">0</span> <!-- Main Container -->
+    <main class="container my-5" id="product-detail-container"> <!-- Breadcrumbs -->
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item"><a href="shop.html">Shop</a></li>
+                <li class="breadcrumb-item active" id="detailcategory">Category</li>
+            </ol>
+        </nav> <!-- Dynamic Product Detail Row -->
+        <div class="row g-5 align-items-center mb-5">
+            <div class="col-md-6">
+                <div class="position-relative"> <span id="detail-badge" class="product-badge dnone">Badge</span> <img
+                        id="detail-image" src="" alt="Product Image" class="product-detail-img shadow-sm"> </div>
+            </div>
+            <div class="col-md-6">
+                <h1 id="detail-name" class="display-6 fw-bold mb-2">Product Name Loading...</h1>
+                <div class="mb-3"> <span id="detail-price" class="fs-3 fw-bold text-success me-2">UGX 0</span> <span
+                        id="detail-unit" class="text-muted fs-5">/ Unit</ span>
+                </div>
+                <p id="detail-description" class="lead text-secondary mb-4">Detailed summary description place
+                    container.</p>
+                <h5 class="fw-bold mb-3">Key Benefits</h5>
+                <ul id="detail-benefits" class="list-unstyled mb-4"> <!-- Dynamic List Items --> </ul>
+                <!-- Quantity & Actions -->
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <div class="quantity-control me-2"> <button type="button" id="qty-minus">-</button> <input
+                            type="text" id="qty-input" value="1" readonly> <button type="button"
+                            id="qty-plus">+</button> </div> <button id="detail-add-btn"
+                        class="btn btn-gg-primary btnlg flex-grow-1"> Cart <i class="bi bi-cart-plus me-2"></i> Add to
+                        Shopping </button>
+                </div>
+                <div class="border-top pt-3"> <small class="text-muted d-block"><i class="bi bi-truck me-2"></i> Kampala
+                        delivery within 24 hours.</small> <small class="text-muted d-block"><i
+                            class="bi bi-arrowcounterclockwise me-2"></i> 7-day hassle-free return guarantee.</small>
+                </div>
+            </div>
+        </div> <!-- Related Products Grid -->
+        <section class="mt-5 border-top pt-5">
+            <h3 class="mb-4">You May Also Like</h3>
+            <div id="related-products-grid" class="row g-4"> <!-- Related products populated dynamically --> </div>
+        </section>
+    </main> <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p class="small text-light opacity-50">&copy; Glow & Grow Store. Educational Practical Web Development
+                Manual.</p>
+        </div>
+    </footer> <!-- Toast Component -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="global-toast" class="toast align-items-center text-white bgdark border-0" role="alert"
+            aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body" id="global-toast-body">Notification</ div> <button type="button"
+                        class="btn-close btn-close-white me-2 mauto" data-bs-dismiss="toast"></button> </div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/ bootstrap.bundle.min.js"></script>
+        <script src="js/products.js"></script>
+        <script src="js/script.js"></script>
+</body>
+
+</html>

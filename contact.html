@@ -1,0 +1,124 @@
+{ "CELL_FORMAT_WHOLE_TABLE": { "CELL_GROUP": { "BACKGROUND_COLOR": "#F4F4F6" } } } None
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Glow & Grow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/ bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/ bootstrap-icons.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2? family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600; 700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="announcement-bar"> Free Kampala delivery on orders above UGX 100,000 | 100% Natural Botanical Formulas
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-gg sticky-top">
+        <div class="container"> <a class="navbar-brand brand-font fw-bold" href="index.html"> <i
+                    class="bi bi-flower1 me-1 text-success"></i> Glow & Grow </a> <button class="navbar-toggler"
+                type="button" data-bstoggle="collapse" data-bs-target="#navbarMain"> <span
+                    class="navbar-toggler-icon"></span> </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center"> <a href="cart.html" class="btn btn-gg-outline cart-iconwrap"> <i
+                            class="bi bi-bag"></i> <span class="cart-badge-count">0</span> </a> </div>
+            </div>
+        </div>
+    </nav>
+    <main class="container my-5">
+        <div class="row g-5"> <!-- Location Details Column -->
+            <div class="col-lg-5">
+                <h1 class="h2 mb-4">Get in Touch</h1>
+                <p class="text-muted mb-4">Have a question about our botanical formulas or an existing order? Send us a
+                    message and our team will get back to you shortly.</p>
+                <div class="d-flex align-items-start mb-3"> <i class="bi bi-geo-alt fs-4 text-success me-3"></i>
+                    <div>
+                        <h6 class="mb-0 fw-bold">Physical Location</h6>
+                        <p class="text-muted mb-0">Acacia Avenue, Kololo, Kampala, Uganda</p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-start mb-3"> <i class="bi bi-telephone fs-4 text-success me-3"></i>
+                    <div>
+                        <h6 class="mb-0 fw-bold">Phone Number</h6>
+                        <p class="text-muted mb-0">+256 700 000 000 / +256 780 000 000</p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-start mb-4"> <i class="bi bi-envelope fs-4 text-success me-3"></i>
+                    <div>
+                        <h6 class="mb-0 fw-bold">Email Support</h6>
+                        <p class="text-muted mb-0">hello@glowandgrow.ug</p>
+                    </div>
+                </div>
+                <div class="card border-0 bg-light p-3">
+                    <h6 class="fw-bold mb-2">Customer Opening Hours</h6>
+                    <table class="table table-sm table-borderless mb-0 small">
+                        <tr>
+                            <td>Monday - Friday:</td>
+                            <td class="text-end fwsemibold">8:00 AM - 6:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Saturday:</td>
+                            <td class="text-end fwsemibold">9:00 AM - 4:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday & Holidays:</td>
+                            <td class="text-end text-muted">Closed</td>
+                        </tr>
+                    </table>
+                </div>
+            </div> <!-- Form Column -->
+            <div class="col-lg-7">
+                <div class="card border-0 shadow-sm p-4">
+                    <div class="card-body">
+                        <h3 class="h4 mb-4">Send Us a Message</h3>
+                        <div id="contact-success-alert" class="alert alertsuccess d-none" role="alert"> <i
+                                class="bi bi-check-circle me-2"></i> Thank you! Your inquiry has been submitted
+                            successfully. </div>
+                        <form id="contact-form" class="needs-validation" novalidate> label">Your Name</label>
+                            <div class="mb-3"> <label for="contact-name" class="form<input type=" text"
+                                    class="form-control" id="contact-name" placeholder="Enter your full name" required>
+                                    <div class="invalid-feedback">Please enter your name.</div>
+                            </div>
+                            <div class="mb-3"> <label for="contact-email" class="formlabel">Your Email</label> <input
+                                    type="email" class="form-control" id="contact-email" placeholder="name@example.com"
+                                    required>
+                                <div class="invalid-feedback">Please enter a valid email address.</div>
+                            </div>
+                            <div class="mb-3"> <label for="contact-subject" class="formlabel">Subject</label> <input
+                                    type="text" class="form-control" id="contact-subject"
+                                    placeholder="e.g. Order Inquiry" required>
+                                <div class="invalid-feedback">Please enter a subject.</div>
+                            </div>
+                            <div class="mb-3"> <label for="contact-message" class="formlabel">Message</label> <textarea
+                                    class="form-control" id="contactmessage" rows="4"
+                                    placeholder="Write your message here..." required></textarea>
+                                <div class="invalid-feedback">Please type out your message.</div>
+                            </div> <button type="submit" class="btn btn-gg-primary btn-lg w-100">Send Message</button>
+                        </form> <small class="text-muted d-block text-center mt-3">Note: Form validation runs on the
+                            client side for demonstration purposes.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container text-center">
+            <p class="small text-light opacity-50">&copy; Glow & Grow Store. Educational Practical Web Development
+                Manual.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/ bootstrap.bundle.min.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

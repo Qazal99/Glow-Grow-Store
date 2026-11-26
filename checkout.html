@@ -1,0 +1,104 @@
+{ } "CELL_FORMAT_WHOLE_TABLE": { "CELL_GROUP": { "BACKGROUND_COLOR": "#F4F4F6" } } None
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout — Glow & Grow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/ bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/ bootstrap-icons.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2? family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600; 700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="announcement-bar"> Free Kampala delivery on orders above UGX 100,000 | 100% Natural Botanical Formulas
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-gg sticky-top">
+        <div class="container"> <a class="navbar-brand brand-font fw-bold" href="index.html"> <i
+                    class="bi bi-flower1 me-1 text-success"></i> Glow & Grow </a> </div>
+    </nav>
+    <main class="container my-5"> <!-- Demo Banner -->
+        <div class="alert alert-warning border-0 shadow-sm mb-4"> <i class="bi bi-info-circle me-2"></i>
+            <strong>Frontend Checkout Demonstration:</strong> This checkout process is simulated for practical learning.
+            No real financial payments are charged. </div>
+        <div id="checkout-wrapper" class="row g-5"> <!-- Delivery & Details Form -->
+            <div class="col-lg-7">
+                <h3 class="h4 mb-3">Delivery & Payment Details</h3>
+                <form id="checkout-form" class="needs-validation" novalidate>
+                    <div class="row g-3">
+                        <div class="col-12"> <label for="fullName" class="form-label">Full Customer Name</label> <input
+                                type="text" class="form-control" id="fullName" placeholder="e.g. Sarah Namubiru"
+                                required>
+                            <div class="invalid-feedback">Please enter your full name.</div>
+                        </div>
+                        <div class="col-md-6"> <label for="phone" class="form-label">Phone Number (Mobile Money)</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="0700000000" required>
+                            <div class="invalid-feedback">Please provide a valid phone number.</div>
+                        </div>
+                        <div class="col-md-6"> <label for="email" class="form-label">Email Address</label> <input
+                                type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                            <div class="invalid-feedback">Please enter a valid email.</div>
+                        </div>
+                        <div class="col-12"> <label for="address" class="form-label">Kampala Delivery Address</label>
+                            <input type="text" class="form-control" id="address"
+                                placeholder="Street name, Plot number, Area" required>
+                            <div class="invalid-feedback">Please enter your local delivery address.</div>
+                        </div>
+                    </div>
+                    <hr class="my-4">
+                    <h4 class="h5 mb-3">Payment Options Selection</h4>
+                    <div class="my-3">
+                        <div class="form-check mb-2"> <input id="momo" name="paymentMethod" type="radio"
+                                class="form-check-input" checked required> <label class="form-check-label fw-semibold"
+                                for="momo">MTN / Airtel Mobile Money (Demo)</label> </div>
+                        <div class="form-check"> <input id="cod" name="paymentMethod" type="radio"
+                                class="form-check-input" required> <label class="form-check-label fw-semibold"
+                                for="cod">Cash on Delivery (Kampala Only)</label> </div>
+                    </div> <button class="w-100 btn btn-gg-primary btn-lg mt-4" type="submit">Complete Simulated
+                        Order</button>
+                </form>
+            </div> <!-- Summary Panel -->
+            <div class="col-lg-5">
+                <div class="card border-0 shadow-sm p-3">
+                    <div class="card-body">
+                        <h4 class="d-flex justify-content-between align-itemscenter mb-3"> <span>Your Order
+                                Summary</span> </h4>
+                        <div id="checkout-items" class="mb-3 border-bottom pb-2"> <!-- Items populated dynamically -->
+                        </div>
+                        <div class="d-flex justify-content-between mb-1"> <span class="text-muted">Subtotal</span> <span
+                                id="checkout-subtotal">UGX 0</span> </div>
+                        <div class="d-flex justify-content-between mb-2"> <span class="text-muted">Delivery</span> <span
+                                id="checkout-delivery" class="textsuccess">UGX 0</span> </div>
+                        <div class="d-flex justify-content-between fs-5 fw-bold text-success border-top pt-2">
+                            <span>Total</span> <span id="checkout-total">UGX 0</span> </div>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- Dynamic Order Confirmation Panel -->
+        <div id="order-confirmation" class="text-center py-5 d-none max-w-600 mx-auto"> <i
+                class="bi bi-check-circle-fill text-success display-1"></i>
+            <h2 class="mt-3">Order Placed Successfully!</h2>
+            <p class="lead">Thank you for ordering with Glow & Grow Store.</p>
+            <div class="alert alert-secondary text-center my-4"> <strong>Order Reference Number:</strong> <span
+                    id="order-refnumber" class="text-success font-monospace fs-5">GG-UG-000000</span> </div>
+            <p class="text-muted">We have sent a simulated confirmation receipt to your email address. Our team will
+                contact your provided mobile number prior to package dispatch.</p> <a href="index.html"
+                class="btn btn-gg-primary btn-lg mt-3">Return to Home Page</a>
+        </div>
+    </main>
+    <footer>
+        <div class="container text-center">
+            <p class="small text-light opacity-50">&copy; Glow & Grow Store. Educational Practical Web Development
+                Manual.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/ bootstrap.bundle.min.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

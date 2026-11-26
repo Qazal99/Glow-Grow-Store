@@ -1,0 +1,120 @@
+{ } "CELL_FORMAT_WHOLE_TABLE": { "CELL_GROUP": { "BACKGROUND_COLOR": "#F4F4F6" } } None
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All Products — Glow & Grow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/ bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/ bootstrap-icons.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2? family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600; 700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body> <!-- Announcement Bar -->
+    <div class="announcement-bar"> Free Kampala delivery on orders above UGX 100,000 | 100% Natural Botanical Formulas
+    </div> <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-gg sticky-top">
+        <div class="container"> <a class="navbar-brand brand-font fw-bold" href="index.html"> <i
+                    class="bi bi-flower1 me-1 text-success"></i> Glow & Grow </a> <button class="navbar-toggler"
+                type="button" data-bstoggle="collapse" data-bs-target="#navbarMain"> <span
+                    class="navbar-toggler-icon"></span> </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center"> <a href="cart.html"
+                        class="btn btn-gg-outline cart-iconwrap me-2"> <i class="bi bi-bag"></i> <span
+                            class="cart-badge-count">0</span> </a> </div>
+            </div>
+        </div>
+    </nav> <!-- Header Banner -->
+    <div class="bg-light py-4 border-bottom mb-4">
+        <div class="container text-center">
+            <h1 class="h2 mb-2">Our Natural Products</h1>
+            <p class="text-muted mb-0">Explore our clean, natural formulations priced transparently in UGX.</p>
+        </div>
+    </div> <!-- Catalog Section -->
+    <main class="container mb-5"> <!-- Controls Row -->
+        <div class="row g-3 align-items-center mb-4"> <!-- Keyword Search -->
+            <div class="col-md-4">
+                <div class="input-group"> <span class="input-group-text bg-white border-end-0"><i
+                            class="bi bi-search text-muted"></i></span> <input type="text" id="product-search"
+                        class="form-control border-start-0" placeholder="Search products..."> </div>
+            </div> <!-- Category Filters -->
+            <div class="col-md-5 text-center">
+                <div class="btn-group flex-wrap" role="group"> <button type="button"
+                        class="btn btn-gg-primary filter-btn me-1 mb-1" data-category="All">All</button> <button
+                        type="button" class="btn btn-gg-outline filter-btn me-1 mb-1"
+                        data-category="Haircare">Haircare</button> <button type="button"
+                        class="btn btn-gg-outline filter-btn me-1 mb-1" data-category="Skincare">Skincare</button>
+                    <button type="button" class="btn btn-gg-outline filter-btn me-1 mb-1"
+                        data-category="Bodycare">Bodycare</button> <button type="button"
+                        class="btn btn-gg-outline filter-btn me-1 mb-1" data-category="Wellness">Wellness</button>
+                </div>
+            </div> <!-- Price Sorting -->
+            <div class="col-md-3"> <select id="sort-products" class="form-select">
+                    <option value="default">Sort by: Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                </select> </div>
+        </div> <!-- Result Counter -->
+        <div class="d-flex justify-content-between align-items-center mb-3"> <span id="product-count"
+                class="small text-muted">Showing all products</span> </div> <!-- Product Grid Container -->
+        <div id="shop-products-grid" class="row g-4"> <!-- Dynamically populated via js/script.js --> </div>
+    </main> <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-4">
+                    <h5 class="brand-font fs-4">Glow & Grow</h5>
+                    <p class="small text-light opacity-75">Empowering your natural care journey through ethically
+                        sourced botanical formulations.</p>
+                </div>
+                <div class="col-md-2">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop Catalog</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Customer Care</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="checkout.html">Checkout Demo</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Store Location</h5>
+                    <p class="small text-light opacity-75 mb-1"><i class="bi bi-geo-alt me-2"></i>Acacia Avenue, Kololo,
+                        Kampala, Uganda</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center small text-light opacity-50"> &copy; Glow & Grow Store. Educational Practical Web
+                Development Manual. </div>
+        </div>
+    </footer> <!-- Toast Component -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="global-toast" class="toast align-items-center text-white bgdark border-0" role="alert"
+            aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body" id="global-toast-body">Notification</ div> <button type="button"
+                        class="btn-close btn-close-white me-2 mauto" data-bs-dismiss="toast"></button> </div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/ bootstrap.bundle.min.js"></script>
+        <script src="js/products.js"></script>
+        <script src="js/script.js"></script>
+</body>
+
+</html>
